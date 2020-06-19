@@ -1,3 +1,5 @@
+
+
 Game stages
 ```
 Game stages
@@ -22,6 +24,7 @@ Game stages
           └──── large numbers of units
 ```
 Theses:
+- ramp detection
 - map control
 - scouting (speed overlords, zerglings)
 - creep spreading
@@ -29,4 +32,5 @@ Theses:
 - harassing the enemy
 - resource income calculation
 - enemy development simulation
+- enemy army movement simulation
 - combat simulation
