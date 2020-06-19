@@ -23,7 +23,7 @@ Game stages
 ```
 Theses:
 - map control
-- scouting
+- scouting (speed overlords, zerglings)
 - creep spreading
 - building static defense
 - harassing the enemy
