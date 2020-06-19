@@ -1,18 +1,24 @@
+Game stages
 ```
-project
-│   README.md
-│   file001.txt    
-│
-└───folder1
-│   │   file011.txt
-│   │   file012.txt
-│   │
-│   └───subfolder1
-│       │   file111.txt
-│       │   file112.txt
-│       │   ...
-│   
-└───folder2
-    │   file021.txt
-    │   file022.txt
+    Game stages
+    |
+    └──── early game (1-2 bases, supply limit < 40)
+    |     └──── strict build order
+    |     └──── limited resources
+    |     └──── limited army
+    |     └──── limited build choices
+    |     └──── 1 front
+    |
+    └──── mid game   (1-3 bases, supply limit 40 - 100)
+    |     └──── build order
+    |     └──── possibility to harass enemy
+    |     └──── number of fronts depends on number of the bases  
+    |
+    └──── late game  (3+ bases, supply limit 100+)
+          └──── build order is completely vague and is depending on enemy state
+          └──── harassing the enemy is mandatory
+          └──── potential attack from everywhere
+          └──── enemy has any units
+          └──── large numbers of units
+
 ```
