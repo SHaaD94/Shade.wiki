@@ -1,6 +1,6 @@
 Game stages
 ```
-    Game stages
+Game stages
     |
     └──── early game (1-2 bases, supply limit < 40)
     |     └──── strict build order
@@ -20,5 +20,12 @@ Game stages
           └──── potential attack from everywhere
           └──── enemy has any units
           └──── large numbers of units
-
 ```
+Theses:
+- map control
+- scouting
+- creep spreading
+- building static defense
+- harassing the enemy
+- resource income calculationassdsdd
+- enemy simulation
