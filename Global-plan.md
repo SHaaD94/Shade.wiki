@@ -31,6 +31,8 @@ Theses:
 - building static defense
 - harassing the enemy
 - resource income calculation
+- resource management (reassigning from minerals to gas and back)
 - enemy development simulation
 - enemy army movement simulation
 - combat simulation
+- counter units combinations
