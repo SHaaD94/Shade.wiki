@@ -27,5 +27,6 @@ Theses:
 - creep spreading
 - building static defense
 - harassing the enemy
-- resource income calculationassdsdd
-- enemy simulation
+- resource income calculation
+- enemy development simulation
+- combat simulation
